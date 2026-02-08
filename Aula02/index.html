@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Usuario</title>
+</head>
+<body>
+    <h2>Criar Novo Usuario</h2>
+    <form action="processar.php" method="POST">
+        <label>ID:</label><br>
+        <input type="number" name="id" required><br><br>
+
+        <label>Username:</label><br>
+        <input type="text" name="username" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <button type="submit">Salvar Usuario</button>
+    </form>
+</body>
+</html>
